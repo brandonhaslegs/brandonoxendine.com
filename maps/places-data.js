@@ -41323,7 +41323,7 @@ window.PLACES_DATA = {
     {
       "city": "Prague",
       "category": "restaurant",
-      "list": "want to go",
+      "list": "favorite",
       "name": "Kantýna",
       "url": "https://www.google.com/maps/place/Kant%C3%BDna/data=!4m2!3m1!1s0x470b9493318bf7bd:0x81bf0ac8583c1c13",
       "note": "sina posted a pic of this place in her stories",
@@ -41359,6 +41359,306 @@ window.PLACES_DATA = {
       "note": "",
       "lat": 50.078704300000005,
       "lng": 14.436554200000003
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Sugo Pasta Bar",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sugo%20Pasta%20Bar%2C%20Sokolovsk%C3%A1%20715%2F107%2C%20Praha%208",
+      "note": "",
+      "lat": 50.0947931,
+      "lng": 14.454209
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Pomalu pomalu",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pomalu%20pomalu%2C%20Slav%C3%ADkova%201571%2F6%2C%20Praha%203",
+      "note": "",
+      "lat": 50.0788367,
+      "lng": 14.4484809
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Alma",
+      "url": "https://www.google.com/maps/search/?api=1&query=Alma%2C%20V%20Jirch%C3%A1%C5%99%C3%ADch%20150%2F8%2C%20Praha%201",
+      "note": "",
+      "lat": 50.0800529,
+      "lng": 14.4166114
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Naše maso",
+      "url": "https://www.google.com/maps/search/?api=1&query=Na%C5%A1e%20maso%2C%20Dlouh%C3%A1%20727%2F39%2C%20Praha%201",
+      "note": "",
+      "lat": 50.090931,
+      "lng": 14.4268989
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "SKÔ",
+      "url": "https://www.google.com/maps/search/?api=1&query=SK%C3%94%2C%20Hala%2028%2C%20Bubensk%C3%A9%20n%C3%A1b%C5%99e%C5%BE%C3%AD%20306%2F13%2C%20Praha%207",
+      "note": "",
+      "lat": 50.0986305,
+      "lng": 14.4470421
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Sandwich Rodeo",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sandwich%20Rodeo%2C%20Milady%20Hor%C3%A1kov%C3%A9%2043%2C%20Praha%207",
+      "note": "",
+      "lat": 50.099679,
+      "lng": 14.4276321
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Biskup Restaurace",
+      "url": "https://www.google.com/maps/search/?api=1&query=Biskup%20Restaurace%2C%20Hradebn%C3%AD%201%2C%20Praha%201",
+      "note": "",
+      "lat": 50.0909896,
+      "lng": 14.4269289
+    },
+    {
+      "city": "Prague",
+      "category": "restaurant",
+      "list": "favorite",
+      "name": "Óda",
+      "url": "https://www.google.com/maps/search/?api=1&query=%C3%93da%2C%20Chrudimsk%C3%A1%205%2C%20Praha%203",
+      "note": "",
+      "lat": 50.0774763,
+      "lng": 14.4620803
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Furiant",
+      "url": "https://www.google.com/maps/search/?api=1&query=Furiant%2C%20Smetanovo%20n%C3%A1b%C5%99e%C5%BE%C3%AD%202%2C%20Praha%201",
+      "note": "temporary pop-up",
+      "lat": 50.0816826,
+      "lng": 14.41321
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Eska Karlín",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eska%20Karl%C3%ADn%2C%20Pernerova%20673%2F49%2C%20Praha%208",
+      "note": "",
+      "lat": 50.0913622,
+      "lng": 14.454374
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Café Letka",
+      "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Letka%2C%20Letohradsk%C3%A1%20557%2F44%2C%20Praha%207",
+      "note": "",
+      "lat": 50.0982094,
+      "lng": 14.4255021
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Supernova Bakehouse",
+      "url": "https://www.google.com/maps/search/?api=1&query=Supernova%20Bakehouse%2C%20Na%20Z%C3%A1tor%C3%A1ch%201625%2F3%2C%20Praha%207",
+      "note": "",
+      "lat": 50.108117,
+      "lng": 14.4378805
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Café Savoy",
+      "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Savoy%2C%20V%C3%ADt%C4%9Bzn%C3%A1%20124%2F5%2C%20Praha%205",
+      "note": "",
+      "lat": 50.0809258,
+      "lng": 14.4072158
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Místo",
+      "url": "https://www.google.com/maps/search/?api=1&query=M%C3%ADsto%2C%20Bubene%C4%8Dsk%C3%A1%2012%2C%20Praha%206",
+      "note": "",
+      "lat": 50.0990304,
+      "lng": 14.4044095
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Sodo",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sodo%2C%20Wuchterlova%20343%2F1%2C%20Praha%206",
+      "note": "",
+      "lat": 50.0972643,
+      "lng": 14.397624
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "Alf & Bet",
+      "url": "https://www.google.com/maps/search/?api=1&query=Alf%20%26%20Bet%2C%20Sv%C4%9Btova%20454%2F2%2C%20Praha%208",
+      "note": "",
+      "lat": 50.1057726,
+      "lng": 14.473408
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "DECAGRAM",
+      "url": "https://www.google.com/maps/search/?api=1&query=DECAGRAM%2C%20Vac%C3%ADnova%20876%2F10%2C%20Praha%208",
+      "note": "",
+      "lat": 50.1044343,
+      "lng": 14.4772162
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "KRO Libeň",
+      "url": "https://www.google.com/maps/search/?api=1&query=KRO%20Libe%C5%88%2C%20Boudn%C3%ADkova%202506%2F3%2C%20Praha%208",
+      "note": "",
+      "lat": 50.1041704,
+      "lng": 14.4687137
+    },
+    {
+      "city": "Prague",
+      "category": "cafes and bakeries",
+      "list": "favorite",
+      "name": "KOPI",
+      "url": "https://www.google.com/maps/search/?api=1&query=KOPI%2C%20Zenklova%202530%2F23%2C%20Praha%208",
+      "note": "",
+      "lat": 50.1054057,
+      "lng": 14.4727251
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Bukowski's Bar",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bukowski%27s%20Bar%2C%20Bo%C5%99ivojova%20689%2F86%2C%20Praha%203",
+      "note": "",
+      "lat": 50.0830711,
+      "lng": 14.4485941
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Bar Cobra",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Cobra%2C%20Milady%20Hor%C3%A1kov%C3%A9%20688%2F8%2C%20Praha%207",
+      "note": "",
+      "lat": 50.0992442,
+      "lng": 14.4321173
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Black Angel's Bar",
+      "url": "https://www.google.com/maps/search/?api=1&query=Black%20Angel%27s%20Bar%2C%20Starom%C4%9Bstsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%2029%2C%20Praha%201",
+      "note": "",
+      "lat": 50.0864803,
+      "lng": 14.4200492
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Pivnice U Járy",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pivnice%20U%20J%C3%A1ry%2C%20Dalimilova%20577%2F1%2C%20Praha%203",
+      "note": "",
+      "lat": 50.0860888,
+      "lng": 14.4484876
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Revír Karlín",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rev%C3%ADr%20Karl%C3%ADn%2C%20Karolinsk%C3%A1%20707%2F7%2C%20Praha%208",
+      "note": "",
+      "lat": 50.0949637,
+      "lng": 14.4455116
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Taigen",
+      "url": "https://www.google.com/maps/search/?api=1&query=Taigen%2C%20Bude%C4%8Dsk%C3%A1%201010%2F18%2C%20Praha%202",
+      "note": "",
+      "lat": 50.0747492,
+      "lng": 14.4421747
+    },
+    {
+      "city": "Prague",
+      "category": "bar",
+      "list": "favorite",
+      "name": "Bonvivant's CTC",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bonvivant%27s%20CTC%2C%20M%C3%A1nesova%201405%2F55%2C%20Praha%202",
+      "note": "",
+      "lat": 50.0778293,
+      "lng": 14.4431393
+    },
+    {
+      "city": "Prague",
+      "category": "vintage",
+      "list": "favorite",
+      "name": "ALMO Vintage",
+      "url": "https://www.google.com/maps/search/?api=1&query=ALMO%20Vintage%2C%20Malt%C3%A9zsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%20474%2F3%2C%20Praha%201",
+      "note": "",
+      "lat": 50.0856251,
+      "lng": 14.4051791
+    },
+    {
+      "city": "Prague",
+      "category": "shop",
+      "list": "favorite",
+      "name": "PageFive",
+      "url": "https://www.google.com/maps/search/?api=1&query=PageFive%2C%20Veverkova%20458%2F5%2C%20Praha%207",
+      "note": "",
+      "lat": 50.0982237,
+      "lng": 14.4317798
+    },
+    {
+      "city": "Prague",
+      "category": "art",
+      "list": "favorite",
+      "name": "Lobster",
+      "url": "https://www.google.com/maps/search/?api=1&query=Lobster%2C%20Schnirchova%201256%2F2%2C%20Praha%207",
+      "note": "",
+      "lat": 50.1010742,
+      "lng": 14.4355667
+    },
+    {
+      "city": "Prague",
+      "category": "art",
+      "list": "favorite",
+      "name": "Signal Space",
+      "url": "https://www.google.com/maps/search/?api=1&query=Signal%20Space%2C%20Ryt%C3%AD%C5%99sk%C3%A1%20406%2F10%2C%20Praha%201",
+      "note": "",
+      "lat": 50.0842628,
+      "lng": 14.4216171
     },
     {
       "city": "Wrocław",

@@ -134,7 +134,7 @@ City + available category segments:
 - Portland ME -> portland-me : cafes-and-bakeries, restaurants
 - Portland OR -> portland-or : bars, cafes-and-bakeries, other-places, restaurants, shops
 - Porto -> porto : other-places, shops
-- Prague -> prague : bars, clubs, restaurants
+- Prague -> prague : arts, bars, cafes-and-bakeries, clubs, restaurants, shops, vintage-shops
 - Prishtina -> prishtina : arts, bars, cafes-and-bakeries, clubs, experiences, hotels, other-places, restaurants
 - Reinhardtsdorf-Schöna -> reinhardtsdorf-sch-na : other-places
 - Riga -> riga : arts, bars, cafes-and-bakeries, clubs, experiences, flea-markets, other-places, restaurants, shops
