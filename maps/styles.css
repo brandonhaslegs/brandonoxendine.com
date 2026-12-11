@@ -275,6 +275,7 @@ li.closed .place-note {
   border: none;
   border-radius: 8px;
   overflow: hidden;
+  background: rgb(12, 12, 12);
 }
 .category-masonry,
 .category {

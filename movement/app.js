@@ -1,7 +1,9 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
-  const map = L.map('map', { scrollWheelZoom: true, attributionControl: false }).setView([52.52, 13.405], 12);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { maxZoom: 20, subdomains: 'abcd' }).addTo(map);
+  const map = L.map('map', { scrollWheelZoom: true, attributionControl: false, minZoom: 1, maxZoom: 20 }).setView([52.52, 13.405], 12);
+  // Basemap: OpenFreeMap's Dark style (vector tiles, no API key), drawn by MapLibre GL inside Leaflet.
+  const hasWebGL = (() => { try { const canvas = document.createElement('canvas'); return !!(canvas.getContext('webgl2') || canvas.getContext('webgl')); } catch (error) { return false; } })();
+  if (typeof L.maplibreGL === 'function' && hasWebGL) L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/dark' }).addTo(map);
   const routes = L.layerGroup().addTo(map);
   let allRuns = [];
   let allActivities = [];
